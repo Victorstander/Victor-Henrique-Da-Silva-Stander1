@@ -2,7 +2,7 @@
 
 🔭 Atualmente trabalho na area de vendas na empresa Nordeste
 
-🌱 Aspirante a Engenheiro de Software | Estudante de Back-end e Front-end
+🌱 Aspirante a Engenheiro de Software 
 
 💬 Contate-me no email: victor.henrique.stander@gmail.com
 
